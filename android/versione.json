@@ -1,16 +1,16 @@
 {
- "versione": "1.2.6",
- "build": 1793626015,
+ "versione": "1.2.7",
+ "build": 1793626017,
  "data": "2026-11-28",
  "file": {
   "arm64": {
    "nome": "LiveBook-arm64.apk",
-   "sha256": "17d23b7a639ceb563c08aaed813672e9eca4b9885cbb01f38a9d17f67626f03a",
+   "sha256": "c6a3ed797205f5e2a0ac32ca8d90a316ce21239c75e10f78f8e4df1a56d39048",
    "mb": 42
   },
   "armv7": {
    "nome": "LiveBook-armv7.apk",
-   "sha256": "017f7633d47f92f777419497878661b2a2abf06546055104b2bc1fbae80fde0f",
+   "sha256": "f2f5715cf2bb857bdbef1d2f1672fdeab2a358bd0cc9b66e55e467c4b0460fdd",
    "mb": 38
   }
  }
